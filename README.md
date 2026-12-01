@@ -1,4 +1,4 @@
-# Olá, seja bem-vindo(a) ao meu perfil! 👋
+# Olá, seja bem-vindo(a) ao meu perfil!
 
 <p align="center">
   <img src="./header-mateus.svg" alt="Mateus Mendonça - descriptografando o nome" />
