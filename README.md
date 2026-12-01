@@ -1,6 +1,8 @@
 # Olá, seja bem-vindo(a) ao meu perfil! 👋
 
-<!-- Escreva aqui uma frase curta de apresentação (seu nome, o que você curte, seu momento atual) -->
+<p align="center">
+  <img src="./header-mateus.svg" alt="Mateus Mendonça - descriptografando o nome" />
+</p>
 
 ---
 
