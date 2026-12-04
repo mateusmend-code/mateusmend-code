@@ -59,14 +59,13 @@ Projeto que visa a implementação de um **totem inteligente** nas paradas de ô
 
 ---
 
-## 🌐 Meu Portifólio
+## 🌐 Meu Portfólio
 
-Visite meu portifólio para saber mais sobre meu perfil ⬇️
+Visite meu portfólio para saber mais sobre meu perfil ⬇️
 
-<a href="SEU-LINK-AQUI" target="_blank">
+<a href="https://mateusmend-code.github.io/portifolio.me/" target="_blank">
   <img src="https://img.shields.io/badge/Portfólio-Acessar-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar meu portfólio" />
 </a>
- 
 
 
 
